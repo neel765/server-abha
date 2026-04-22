@@ -1,0 +1,27 @@
+{
+  "name": "server-abha",
+  "version": "1.0.0",
+  "description": "Abha portal API server — a Node.js backend for managing dance classes, students, and instructors.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "build": "node --check server.js",
+    "dev:server": "node server.js",
+    "seed": "node seed.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.3.1",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.4.0",
+    "morgan": "^1.10.0",
+    "zod": "^3.23.8"
+  }
+}
